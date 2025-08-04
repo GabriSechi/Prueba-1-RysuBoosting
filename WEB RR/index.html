@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>RYSUBOOSTING - Safe & Fast Boosting Services</title>
+  <meta name="description" content="Professional boosting services with global support. Safe, fast and reliable solutions for gamers worldwide.">
+  <meta name="keywords" content="boosting, gaming services, elo boost, rank boost, safe boosting, fast boosting">
+  <meta name="author" content="RYSUBOOSTING">
+
+  <!-- Open Graph (Social Media Preview) -->
+  <meta property="og:title" content="RYSUBOOSTING | Safe & Fast Boosting Services">
+  <meta property="og:description" content="Professional boosting services with global support. Safe, fast and reliable solutions for gamers worldwide.">
+  <meta property="og:image" content="https://yoursite.com/images/preview.jpg"> <!-- Replace with your image -->
+  <meta property="og:url" content="https://yoursite.com">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card (for Twitter/X previews) -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RYSUBOOSTING | Safe & Fast Boosting Services">
+  <meta name="twitter:description" content="Professional boosting services with global support. Safe, fast and reliable solutions for gamers worldwide.">
+  <meta name="twitter:image" content="https://yoursite.com/images/preview.jpg"> <!-- Same as OG image -->
+
+  <!-- Favicon -->
+  <link rel="icon" href="./assets/imagenes/Loguito.png" type="image/png">
+
+
+  
+  <script src="https://cdn.tailwindcss.com"></script><!-- Tailwind -->  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"><!-- Bootstrap CSS -->  
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> <!-- AOS CSS -->  
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet"><!-- Remix Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="./css/style.css"><!-- CSS -->
+</head>
+
+
+
+
+
+
+
+<body> 
+<!-- NAVBAR -->
+<nav class=" barra fixed top-0 left-0 w-full bg-[#080808] text-white z-50 shadow-md">
+  <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
+
+    <!-- Logo izquierda -->
+    <div class="flex items-center">
+      <img src="./assets/imagenes/Loguito.png" alt="Logo" class="h-10">
+    </div>
+
+    <!-- Botón hamburguesa (móvil) -->
+    <button id="menu-btn" class="md:hidden focus:outline-none">
+      <img src="./assets/imagenes/hamburger.svg" alt="menu" class="w-7 h-7">
+    </button>
+
+    <!-- Links centro -->
+    <div id="menu" class="hidden md:flex flex-col md:flex-row gap-6 items-center bg-[#080808] md:bg-transparent absolute md:static top-16 left-0 w-full md:w-auto p-6 md:p-0">
+      <a href="#shop" class="flex items-center gap-2 hover:text-yellow-500 transition">
+        <img src="./assets/icons/star-gold.svg" class="w-4 h-4" alt=""><i class="bi bi-cart4"></i>  Shop now
+      </a>
+      <a href="#how" class="flex items-center gap-2 hover:text-yellow-500 transition">
+        <img src="./assets/icons/star-gold.svg" class="w-4 h-4" alt=""><i class="bi bi-gear"></i>  How it works
+      </a>
+      <a href="#why" class="flex items-center gap-2 hover:text-yellow-500 transition">
+        <img src="./assets/icons/star-gold.svg" class="w-4 h-4" alt=""><i class="bi bi-person-check-fill"></i> Why Rysu
+      </a>
+      <a href="#reviews" class="flex items-center gap-2 hover:text-yellow-500 transition">
+        <img src="./assets/icons/star-gold.svg" class="w-4 h-4" alt=""><i class="bi bi-star"></i> Reviews
+      </a>
+      <a href="#whatif" class="flex items-center gap-2 hover:text-yellow-500 transition">
+        <img src="./assets/icons/star-gold.svg" class="w-4 h-4" alt=""><i class="bi bi-patch-question"></i> What If..?
+      </a>
+    </div>
+
+    <!-- Redes derecha -->
+    <div class="hidden md:flex gap-4 items-center">
+      <a href="https://x.com/rysurysu" target="_blank"><img src="./assets/imagenes/LogoTwitter.png" alt="Twitter" class="w-5 h-5 hover:opacity-80"></a>
+      <a href="https://www.tiktok.com/@rysufut" target="_blank"><img src="./assets/imagenes/LogoTiktok.png" alt="TikTok" class="w-5 h-5 hover:opacity-80"></a>
+      <a href="https://discord.com/invite/H7mS8WQ5U3" target="_blank"><img src="./assets/imagenes/LogoDiscord.png" alt="Discord" class="w-5 h-5 hover:opacity-80"></a>
+      <a href="https://www.youtube.com/@RYSURYSUFC" target="_blank"><img src="./assets/imagenes/LogoYoutube.png" alt="Youtube" class="w-5 h-5 hover:opacity-80"></a>
+      <a href="#"><img src="../assets/imagenes/LogoInstagram.png" alt="Instagram" class="w-5 h-5 hover:opacity-80"></a>
+    </div>
+  </div>
+</nav>
+
+
+
+  <!-- HEADER -->
+  <header class="hero">
+    <!-- Video de fondo -->
+    <video autoplay muted loop playsinline class="header-video" poster="">
+      <source src="assets/videos/BlurBanner.mp4" type="video/mp4" media="(min-width: 769px)">
+      <source src="assets/videos/BannerGameplay.mp4" type="video/mp4" media="(max-width: 768px)">
+    </video>
+
+    <!-- Overlay oscuro para mejorar contraste -->
+    <div class="overlay"></div>
+
+    <!-- Contenido del header -->
+    <div class="hero-content center">
+      <h1 class="main-title">BOOST. WIN. <span class="fix-spacing">REPEAT</span></h1>
+      <h2 class="sub-title">GET THE <span>BEST</span> REWARDS</h2>
+      <p class="trustline">Trusted by thousands of players worldwide</p>
+
+      <div class="cta-buttons">
+        <a href="#" class="btn">
+          <i class="ri-shopping-cart-2-fill"></i> Shop
+        </a>
+        <a href="#" class="link-icon">
+          <i class="ri-settings-4-fill"></i> How it Works
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- X3 ESLOGAN ENLACE -->
+<section class="Enlace">
+  <blockquote data-aos="fade-right" class="quote">
+    <span class="relative inline-block before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-[#FFD700]">
+      <span class="highlight">CHEAPEST💸</span>
+    </span>
+    prices on the market
+  </blockquote>
+
+  <blockquote data-aos="fade-left"class="quote">
+    without
+    <span class="relative inline-block before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-[#FFD700]">
+      <span class="highlight">ANY STRESS😌</span>
+    </span>
+  </blockquote>
+
+  <blockquote data-aos="fade-right" class="quote">
+    <span class="relative inline-block before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-[#FFD700]">
+      <span class="highlight">AVAILABLE🎮</span>
+    </span>
+    for all platforms
+  </blockquote>
+
+  <blockquote data-aos="fade-left" class="quote">
+    beat the
+    <span class="relative inline-block before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-[#FFD700]">
+      <span class="highlight">POWER CURVE⚡</span>
+    </span>  
+  </blockquote>
+</section>
+</div>
+<!-- Barra de descuento infinita -->
+<div class="w-full overflow-hidden border-b border-yellow-600 h-10 sm:h-14 flex items-center" style="background-color: #FFD700;">
+  <div class="marquee relative flex whitespace-nowrap">
+    
+    <!-- Bloque 1 -->
+    <div class="marquee-content flex items-center space-x-1">
+      <span class="font-bold text-black tracking-wide mx-4 sm:mx-8 text-sm sm:text-base">
+        5% DISCOUNT AS WELCOME!
+      </span>
+      <a href="https://enlace1.com" target="_blank">
+        <img src="./assets/imagenes/LogoTwitter.png" alt="Logo1" class="h-5 sm:h-6">
+      </a>
+      <a href="https://enlace2.com" target="_blank">
+        <img src="./assets/imagenes/LogoTiktok.png" alt="Logo2" class="h-5 sm:h-6">
+      </a>
+      <a href="https://enlace3.com" target="_blank">
+        <img src="./assets/imagenes/LogoDiscord.png" alt="Logo3" class="h-5 sm:h-6">
+      </a>
+    </div>
+
+    <!-- Bloque 2 -->
+    <div class="marquee-content flex items-center space-x-1">
+      <span class="font-bold text-black tracking-wide mx-4 sm:mx-8 text-sm sm:text-base">
+        8% DISCOUNT FOR RETURNING CUSTOMERS!
+      </span>
+      <a href="https://enlace1.com" target="_blank">
+        <img src="./assets/imagenes/LogoInstagram.png" alt="Logo1" class="h-5 sm:h-6">
+      </a>
+      <a href="https://enlace2.com" target="_blank">
+        <img src="./assets/imagenes/LogoYoutube.png" alt="Logo2" class="h-5 sm:h-6">
+      </a>
+      <a href="https://enlace3.com" target="_blank">
+        <img src="./assets/imagenes/LogoDiscord.png" alt="Logo3" class="h-5 sm:h-6">
+      </a>
+    </div>
+
+    <!-- Bloque 3 -->
+    <div class="marquee-content flex items-center space-x-1">
+      <span class="font-bold text-black tracking-wide mx-4 sm:mx-8 text-sm sm:text-base">
+        10% DISCOUNT FOR MONTHLY PACKS!
+      </span>
+      <a href="https://enlace1.com" target="_blank">
+        <img src="./assets/imagenes/LogoTwitter.png" alt="Logo1" class="h-5 sm:h-6">
+      </a>
+      <a href="https://enlace2.com" target="_blank">
+        <img src="./assets/imagenes/LogoTiktok.png" alt="Logo2" class="h-5 sm:h-6">
+      </a>
+      <a href="https://enlace3.com" target="_blank">
+        <img src="./assets/imagenes/LogoDiscord.png" alt="Logo3" class="h-5 sm:h-6">
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- Servicios -->
+<section class="py-12">
+  <div class="max-w-7xl mx-auto px-6">
+    
+    <!-- Título -->
+  <h2 
+  class="text-5xl sm:text-6xl md:text-8xl font-impact text-white drop-shadow-lg text-center my-6 sm:my-12 md:my-24" 
+  data-aos="zoom-in-left" 
+  data-aos-duration="800">
+  SERVICES
+</h2>
+
+
+    <!-- Grid -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8 gap-8 mb-24" data-aos="fade-right">
+
+      <!-- Item -->
+      <div class="relative w-full h-[250px] sm:h-[450px] overflow-hidden rounded-lg shadow-2xl group">
+        <img src="./assets/imagenes/ServicioFC2.png" alt="ESL" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+          
+        </div>
+        <div class="absolute bottom-0 left-0 w-full bg-black text-white text-center py-2 sm:py-3 text-sm sm:text-lg font-impact">
+          WEEKEND LEAGUE
+        </div>
+         <span class="absolute top-2 right-2 bg-yellow-400 text-black text-xs font-bold px-2 py-1 rounded shadow-md">
+    BEST SELLER
+  </span>
+
+      </div>
+
+      <!-- Item -->
+      <div class="relative w-full h-[250px] sm:h-[450px] overflow-hidden rounded-lg shadow-lg group">
+        <img src="./assets/imagenes/ServicioCoaching2.png" alt="Coaching" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+         
+        </div>
+        <div class="absolute bottom-0 left-0 w-full bg-black text-white text-center py-2 sm:py-3 text-sm sm:text-lg font-impact">
+          COACHING
+        </div>
+      </div>
+
+      <!-- Item -->
+      <div class="relative w-full h-[250px] sm:h-[450px] overflow-hidden rounded-lg shadow-lg group">
+        <img src="./assets/imagenes/ServicioRivals2.png" alt="Division Rivals" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+          
+        </div>
+        <div class="absolute bottom-0 left-0 w-full bg-black text-white text-center py-2 sm:py-3 text-sm sm:text-lg font-impact">
+          DIVISION RIVALS
+        </div>
+      </div>
+
+      <!-- Item -->
+      <div class="relative w-full h-[250px] sm:h-[450px] overflow-hidden rounded-lg shadow-lg group">
+        <img src="./assets/imagenes/ServicioDIscord.png" alt="VIP Rooms" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+         
+        </div>
+        <div class="absolute bottom-0 left-0 w-full bg-black text-white text-center py-2 sm:py-3 text-sm sm:text-lg font-impact">
+          VIP ROOMS
+        </div>
+         <span class="absolute top-2 right-2 bg-yellow-400 text-black text-xs font-bold px-2 py-1 rounded shadow-md">
+    BEST SELLER
+  </span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    
+    <!-- Título -->
+    <h2 
+      class="text-4xl md:text-5xl font-impact text-black mb-12"
+      data-aos="fade-left" 
+      data-aos-duration="800">
+      HOW IT WORKS
+    </h2>
+    
+    <!-- Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-12 text-black">
+      
+      <!-- Paso 1 -->
+      <div class="flex flex-col items-center" data-aos="fade-left" data-aos-delay="100">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full border-2 border-black text-xl font-bold mb-4">
+          1
+        </div>
+        <p class="font-semibold text-lg">CHOOSE <br> YOUR RANK</p>
+      </div>
+      
+      <!-- Paso 2 -->
+      <div class="flex flex-col items-center" data-aos="fade-left" data-aos-delay="200">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full border-2 border-black text-xl font-bold mb-4">
+          2
+        </div>
+        <p class="font-semibold text-lg">WE PLAY <br> SAFE & MANUAL</p>
+      </div>
+      
+      <!-- Paso 3 -->
+      <div class="flex flex-col items-center" data-aos="fade-left" data-aos-delay="300">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full border-2 border-black text-xl font-bold mb-4">
+          3
+        </div>
+        <p class="font-semibold text-lg">OPEN & ENJOY <br> YOUR REWARDS</p>
+      </div>
+      
+    </div>
+    
+  </div>
+</section>
+
+<!-- WHY RYSU -->
+<section class="py-16 text-white">
+  <div class="max-w-6xl mx-auto px-6">
+    
+    <!-- Título -->
+<h2 
+  class="text-5xl sm:text-6xl md:text-8xl font-impact text-white drop-shadow-lg text-center my-6 sm:my-12 md:my-24" 
+  data-aos="zoom-in-left" 
+  data-aos-duration="800">
+  WHY RYSU
+</h2>
+
+
+    <!-- GRID DE BLOQUES -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-16 text-center">
+  
+  <!-- RECORD -->
+  <div data-aos="fade-left">        
+    <p class="mt-2 text-gray-200 text-xl sm:text-2xl font-semibold">SPANISH RECORD</p>
+    <span class="relative inline-block mt-2 before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-[#FFD700] px-6 py-2">
+      <span class="highlight text-black font-impact text-3xl sm:text-5xl font-bold tracking-wider flex items-center justify-center gap-2">
+        BEST STREAK (253-0)
+      </span>
+    </span>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div data-aos="fade-left">
+    <p class="mt-2 text-gray-200 text-xl sm:text-2xl font-semibold">+3 YEARS OF</p>
+    <span class="relative inline-block mt-2 before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-[#FFD700] px-6 py-2">
+      <span class="highlight text-black font-impact text-3xl sm:text-5xl font-bold tracking-wider">
+        BOOSTING EXPERIENCE
+      </span>
+    </span>
+  </div>
+
+  <!-- ACCOUNTS -->
+  <div data-aos="fade-left">
+    <p class="mt-2 text-gray-200 text-xl sm:text-2xl font-semibold">+400</p>
+    <span class="relative inline-block mt-2 before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-[#FFD700] px-6 py-2">
+      <span class="highlight text-black font-impact text-3xl sm:text-5xl font-bold tracking-wider">
+        ACCOUNTS PLAYED
+      </span>
+    </span>
+  </div>
+
+  <!-- SUPPORT -->
+  <div data-aos="fade-left">
+    <p class="mt-2 text-gray-200 text-xl sm:text-2xl font-semibold">24/7</p>
+    <span class="relative inline-block mt-2 before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-[#FFD700] px-6 py-2">
+      <span class="highlight text-black font-impact text-3xl sm:text-5xl font-bold tracking-wider">
+        CUSTOMER SUPPORT
+      </span>
+    </span>
+  </div>
+
+</div>
+<!-- REVIEWS -->
+<section class="max-w-6xl mx-auto px-6 py-16 mt-20">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Review 1 -->
+    <div data-aos="fade-up" class="bg-white rounded-2xl shadow-lg p-6 flex flex-col justify-between">
+      <p class="text-gray-700 text-lg italic mb-4">
+        “outstanding service. ordered rank achieved every time even with specific objectives. games played very quick. 10000% would recommend 👍👍👍”
+      </p>
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gray-200">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-6 h-6 text-gray-600" viewBox="0 0 16 16">
+            <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm4-3a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/>
+            <path d="M14 14s-1-1.5-6-1.5S2 14 2 14s1-4 6-4 6 4 6 4z"/>
+          </svg>
+        </div>
+        <div>
+          <p class="font-impact text-black text-lg">xImGreen</p>
+          <div class="flex text-yellow-400">
+            <!-- 5 estrellas igual que arriba -->
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+          </div>
+          <p class="text-sm text-gray-500">Via Twitter/X</p>
+        </div>
+      </div>
+    </div>    <!-- Review 2 -->
+    <div data-aos="fade-up" class="bg-white rounded-2xl shadow-lg p-6 flex flex-col justify-between">
+      <p class="text-gray-700 text-lg italic mb-4">
+        “Appreciate it bro, honestly from here on out let’s just say I’m doing every weekend.”
+      </p>
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gray-200">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-6 h-6 text-gray-600" viewBox="0 0 16 16">
+            <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm4-3a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/>
+            <path d="M14 14s-1-1.5-6-1.5S2 14 2 14s1-4 6-4 6 4 6 4z"/>
+          </svg>
+        </div>
+        <div>
+          <p class="font-impact text-black text-lg">Samir</p>
+          <div class="flex text-yellow-400">
+            <!-- 5 estrellas igual que arriba -->
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+          </div>
+          <p class="text-sm text-gray-500">Via Discord</p>
+        </div>
+      </div>
+    </div>
+        <!-- Review 3 -->
+    <div data-aos="fade-up" class="bg-white rounded-2xl shadow-lg p-6 flex flex-col justify-between">
+      <p class="text-gray-700 text-lg italic mb-4">
+        “You've helped me out a ton with getting Rank one almost every single time. You always let me know when you are logging on. Great service”
+      </p>
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gray-200">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-6 h-6 text-gray-600" viewBox="0 0 16 16">
+            <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm4-3a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/>
+            <path d="M14 14s-1-1.5-6-1.5S2 14 2 14s1-4 6-4 6 4 6 4z"/>
+          </svg>
+        </div>
+        <div>
+          <p class="font-impact text-black text-lg">Adrialito</p>
+          <div class="flex text-yellow-400">
+            <!-- 5 estrellas igual que arriba -->
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.946h4.15c.97 0 1.371 1.24.588 1.81l-3.36 2.442 1.287 3.946c.3.921-.755 1.688-1.54 1.118L10 13.348l-3.36 2.442c-.785.57-1.84-.197-1.54-1.118l1.287-3.946-3.36-2.442c-.783-.57-.382-1.81.588-1.81h4.15l1.286-3.946z"/></svg>
+          </div>
+          <p class="text-sm text-gray-500">Via Twitter/X</p>
+        </div>
+      </div>
+    </div>
+        <!-- Reviews foto -->
+ <div class="bg-white rounded-2xl shadow-2xl h-[300px] overflow-hidden border-2 border-white shadow-xl" data-aos="fade-up">
+    <img src="./assets/imagenes/Review1.png" 
+         alt="Review Screenshot" 
+         class="w-full h-full object-cover">
+  </div>
+   <div class="bg-white rounded-2xl shadow-2xl h-[300px] overflow-hidden border-2 border-white shadow-xl" data-aos="fade-up" >
+    <img src="./assets/imagenes/Review2.png" 
+         alt="Review Screenshot" 
+         class="w-full h-full object-cover">
+  </div>
+   <div class="bg-white rounded-2xl shadow-2xl h-[300px] overflow-hidden border-2 border-white shadow-xl" data-aos="fade-up">
+    <img src="./assets/imagenes/Review3.png" 
+         alt="Review Screenshot" 
+         class="w-full h-full object-cover">
+  </div>
+    </div>
+</section>
+
+</section>
+
+
+    <!-- Logos redes -->
+    <!-- <div class="flex justify-center items-center gap-6 mt-16" data-aos="fade-left">
+      <img src="./assets/imagenes/LogoTwitter.png" alt="Twitter" class="h-10 sm:h-12">
+      <img src="./assets/imagenes/LogoTiktok.png" alt="TikTok" class="h-10 sm:h-12">
+      <img src="./assets/imagenes/LogoDiscord.png" alt="Discord" class="h-10 sm:h-12">
+      <img src="./assets/imagenes/LogoInstagram.png" alt="Instagram" class="h-10 sm:h-12">
+      <img src="./assets/imagenes/LogoYoutube.png" alt="YouTube" class="h-10 sm:h-12">
+    </div> -->
+
+  </div>
+</section>  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script><!-- Bootstrap JS -->  
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><!-- AOS JS -->  
+  <script src="./js/main.js"></script><!-- JS -->
+</body>
+<!-- FOOTER -->
+<footer class="bg-black text-gray-400 text-sm py-6 mt-12">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+
+    <!-- Copyright -->
+    <p class="text-center md:text-left">
+      © 2025 Rysu. Todos los derechos reservados.
+    </p>
+
+    <!-- Links legales -->
+    <div class="flex flex-wrap justify-center md:justify-end gap-4">
+      <a href="./legal/aviso-legal.html" class="hover:text-yellow-500 transition">Aviso legal</a>
+      <a href="./legal/privacidad.html" class="hover:text-yellow-500 transition">Política de privacidad</a>
+      <a href="./legal/cookies.html" class="hover:text-yellow-500 transition">Política de cookies</a>
+      <a href="./legal/terminos.html" class="hover:text-yellow-500 transition">Términos y condiciones</a>
+    </div>
+  </div>
+</footer>
+
+</html>
+

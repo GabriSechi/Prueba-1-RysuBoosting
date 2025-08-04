@@ -1,0 +1,368 @@
+/* ================================
+   🔤 Font Import
+================================ */
+@font-face {
+  font-family: 'Impact1';
+  src: url('../assets/fuentes/impact.ttf');
+}
+
+
+html, body {
+  overflow-x: hidden;
+}
+
+/* ================================
+   🌑 Global Styles
+================================ */
+body {
+  background-color: #080808;
+  background-image: url("../assets/imagenes/FondoGameplayStatic.jpg");
+  color: white;
+  background-repeat: no-repeat;
+  /* background-position: center center; */
+  background-size: cover;
+  background-attachment: fixed;  
+
+  margin: 0;
+  padding: 0;
+}
+
+/* ================================
+   🎥 HEADER STYLES
+   Video background responsive
+================================ */
+header {
+  position: relative;
+  width: 100%;
+  min-height: 100vh; /* Ocupa 70% del alto en escritorio */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+}
+
+/* 📽️ Video de fondo */
+header video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover; /* Ajuste sin deformación */
+  z-index: -1; /* Detrás del contenido */
+}
+
+/* 🌓 Overlay para mejorar contraste */
+header::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.55); /* Oscurece */
+  z-index: 0;
+}
+
+/* 📱 Ajustes responsive del header */
+@media (max-width: 768px) {
+  header {
+    min-height: 40vh; /* 40% en móvil */
+  }
+}
+
+/* ================================
+   📌 Contenido dentro del header
+================================ */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 20px;
+}
+
+/* Alineación (elige .center o .left en HTML) */
+.hero-content.center {
+  text-align: center;
+  margin: 0 auto;
+}
+.hero-content.left {
+  text-align: left;
+  margin-left: 8%;
+}
+
+/* ================================
+   ✨ Titulos ULTRA grandes y compactos
+================================ */
+.main-title {
+  font-size: 5rem; /* antes 4rem */
+  font-weight: 900;
+  color: #FFD700; /* Dorado */
+  margin-bottom: 2px; /* casi nada de espacio */
+  font-family: 'Impact1', sans-serif;
+  line-height: 1.05; /* ultra compacto */
+}
+
+.sub-title {
+  font-size: 2.8rem; /* antes 2.2rem */
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px; /* muy poco espacio */
+  line-height: 1.1;
+  
+}
+.sub-title span {
+  color: #FFD700; /* BEST en dorado */
+}
+
+.fix-spacing {
+  letter-spacing: 3px; /* solo afecta a REPEAT */
+}
+
+.trustline {
+  font-size: 1.4rem;
+  color: #ddd;
+  margin-bottom: 12px;
+  line-height: 1.2;
+  display: inline-block;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #FFD700;
+}
+
+/* ================================
+   🔘 Botones CTA (grandes y poderosos)
+================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 36px;
+  border-radius: 10px;
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.3s ease; /* 👈 solo animamos el tamaño */
+  background: #FFD700;
+  color: #000;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.1);       /* 👈 Solo crece */
+  background: #FFD700;         /* 👈 mantiene dorado */
+  color: #000;                 /* 👈 mantiene negro */
+}
+
+.btn.secondary {
+  background: #fff;
+  color: #000;
+}
+/* ================================
+   📱 Responsive ultra compacto
+================================ */
+@media (max-width: 768px) {
+  .main-title {
+    font-size: 3.4rem; /* más grande en móvil */
+    line-height: 1.1;
+  }
+  .sub-title {
+    font-size: 2rem;
+    line-height: 1.15;
+  }
+  .trustline {
+    font-size: 1.1rem;
+  }
+  .btn {
+    width: 100%;
+    justify-content: center;
+    font-size: 1.1rem;
+    padding: 16px 0;
+  }
+}
+/* ================================
+   🔗 Link con icono (no caja)
+================================ */
+
+.link-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.link-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.link-icon:hover {
+  transform: scale(1.15); /* 👈 agranda suavemente */
+  color: #FFD700; /* opcional: cambia a dorado al pasar el mouse */
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 40px; /* 👈 antes tenías 15px, ahora mucho más espacio */
+  flex-wrap: wrap;
+  justify-content: center; /* asegura centrado */
+  align-items: center;
+}
+
+/* Ocultar "How it works" en móvil */
+@media (max-width: 768px) {
+  .link-icon {
+    display: none;
+  }
+   .sub-title {
+    font-size: 1.4rem;  /* más pequeño que el de escritorio */
+    line-height: 1.2;   /* un poco más compacto */
+    white-space: nowrap; /* evita que se corte a otra línea */
+  }
+}
+
+/* ===== SERVICES SECTION ===== */
+.Enlace {
+  padding: 120px 0; /* controlas el espacio general arriba y abajo */
+  text-align: center;
+  background-color: #080808;
+}
+
+/* ✨ Cada bloque */
+/* Blockquotes grandes y consistentes */
+.quote {
+  margin: 30px 0 ;
+  font-size: 2.8rem;       /* tamaño estable */
+  font-weight: 600;        /* similar a font-semibold */
+  text-align: center;      /* centrado */
+  margin-bottom: 50px;     /* separación fija */
+  color: #fff;             /* texto blanco */
+}
+
+/* Texto dorado con tu fuente personalizada */
+.quote .highlight {
+  font-family: sans-serif;
+  color: black;  /* dorado */
+  font-size: 2.8rem;       /* tamaño estable */
+}
+
+
+/* 🎨 Destacado en dorado */
+.highlight {
+  position: relative;
+  display: inline-block;
+  font-family: 'Impact1', sans-serif; /* ✅ usa tu fuente */
+  font-size: 3.4rem;      /* un poco más grande que el resto */
+  font-weight: 900;
+  color: #000;            /* texto negro encima del dorado */
+  font-family: 'Impact1', sans-serif; /* tu fuente personalizada */
+  color: #FFD700; /* dorado */
+}
+
+.highlight::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #FFD700; /* dorado */
+  transform: skewY(-3deg);
+  z-index: -1;
+}
+
+/* 📱 Responsive */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .quote {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  .quote .highlight {
+    font-size: 2.4rem;
+  }
+}
+
+/* Móviles grandes */
+@media (max-width: 768px) {
+  .Enlace {
+    padding: 40px 15px;
+  }
+  .quote {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+  }
+  .quote .highlight {
+    font-size: 1.6rem;
+  }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+  .Enlace {
+    padding: 30px 10px;
+  }
+  .quote {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+  .quote .highlight {
+    font-size: 1.3rem;
+  }
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;   /* ✅ evita scroll horizontal */
+}
+
+
+
+
+.section-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  text-align: center;
+  margin: 80px 0 40px 0;
+  font-family: 'Impact1', sans-serif;
+  color: #FFD700;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #FFD700;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 5s linear infinite;
+}
+.marquee-content {
+  display: flex;
+  align-items: center;
+  padding-right: 8rem; /* espacio entre repeticiones */
+}
+@keyframes marquee {
+  from { transform: translateX(0%); }
+  to   { transform: translateX(15%); } /* 🔥 reinicia antes */
+  }
+
+  .font-impact {
+  font-family: 'Impact', sans-serif;
+}html, body {
+  overflow-x: hidden;
+}
